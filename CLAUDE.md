@@ -25,6 +25,7 @@ blog/
 ├── posts/
 │   ├── index.json      # 글 목록 (파일명 목록)
 │   └── *.md            # 블로그 글
+├── .nojekyll           # GitHub Pages가 .md를 변환하지 않게 함 (삭제 금지)
 └── serve.mjs           # 로컬 확인용 정적 서버 (Node, 의존성 없음, 배포 불필요)
 ```
 
@@ -111,6 +112,13 @@ node serve.mjs
 (Python이 있다면 `python -m http.server 8000`도 됩니다.)
 
 그다음 브라우저에서 `http://localhost:8000` 을 엽니다.
+
+## 배포
+
+GitHub Pages로 배포합니다. `main` 브랜치에 푸시하면 자동으로 반영됩니다.
+
+- 주소: https://niniboy0712-hub.github.io/blog/
+- 하위 경로(`/blog/`)에서 동작하므로 파일 경로는 `/`로 시작하지 않는 상대 경로로 씁니다.
 
 ## 작업 시 확인 사항
 
